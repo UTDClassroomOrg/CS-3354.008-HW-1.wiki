@@ -3,16 +3,23 @@
 ## List of Formulated Functional Requirements:
 
 <!DOCTYPE html>
-FR | Description | Priority (1-10): Ranking by dependencies
+FR | Description | Priority (1-2): Ranking by dependencies
 -- | -- | --
 FR1 | Tank Fight game must allow the player to select a WASD key on the keyboard in order to move in all 4 directions on the main map. | 1
 FR2 | Tank Fight game must allow the player to move throughout the duration of the entire round. | 2
-FR3 | Tank Fight game must allow the player to save their high score into the global leaderboard. | 8
-FR4 | Tank Fight game must allow the player to update their new high score into the global leaderboard. | 9
-FR5 | Tank Fight game must allow the player to shoot bullets by using the tap or mouse click function. | 4
-FR6 | Tank Fight game must allow the player to reload their tank's ammo/bullets by making contact with the ammo pack on the main map. | 6
-FR7 | Tank Fight game must allow the player to take damage from the enemy/AI tank. | 5
-FR8 | Tank Fight game must allow the player to login as a guest if they choose to. | 10
-FR9 | Tank Fight game must allow the player to login with existing credentials if they choose to. | 7
-FR10 | Tank Fight game must allow the player to interact with the main map, being able to collide with walls and collect powers. | 3
+FR3 | Tank Fight game must allow the player to update their new high score into the global leaderboard. | 4
+FR4 | Tank Fight game must allow the player to save their high score into the global leaderboard. | 3
+
+**Note:** The reason for prioritizing these requirements is because one depends on the other to work and they are both built alongside each other.
+
+
+## List of Formulated Non-functional (Quality) Requirements:
+
+<!DOCTYPE html><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: var(--base-size-16); caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">(Non-functional requirements are aspects of a system that do not involve specific features or functions. Instead, they focus on the system's appearance and user experience, which cannot be measured or implemented independently. These requirements need to be transformed into a specific feature, operation, or functionality in order to be achieved.)</p>
+NFR | Description | (Clarification) What does it mean? | (Operationalization) Map to FR - Traceability between NFRs and FRs
+-- | -- | -- | --
+NFR1 | Tank Fight game must have a user-friendly interface to ensure ease of gameplay. | Features that make the game user-friendly: providing an on-screen real-time movement icon, displaying collected powerups and how long they would last, displaying the time duration of the round, etc. | FR1
+NFR2 | Tank Fight game must have a scoring system. | Scores are calculated by: duration of the round (how long it took to win) + pass/fail system depending on whether you defeated the enemy/AI tank or not. If defeated successfully, you get a pass + the round ends. Else, you get a fail and the round ends. Both will yield a new score for the leaderboard | FR3, FR4
+
+
 
