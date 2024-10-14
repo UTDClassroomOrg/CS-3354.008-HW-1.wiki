@@ -22,4 +22,12 @@ NFR1 | Tank Fight game must have a user-friendly interface to ensure ease of ga
 NFR2 | Tank Fight game must have a scoring system. | Scores are calculated by: duration of the round (how long it took to win) + pass/fail system depending on whether you defeated the enemy/AI tank or not. If defeated successfully, you get a pass + the round ends. Else, you get a fail and the round ends. Both will yield a new score for the leaderboard | FR3, FR4
 
 
+### Constraints:
 
+(Constraints typically refer to limitations imposed by the system's environment, hardware, or other external factors that may impact the design and implementation of the system. They are not FRs and NFRs.)
+
+C1. Tank Fight game must have every group member working on an aspect of it, whether it is the Greenfoot coding or the UML diagramming or the features/systems designing.
+
+C2. Tank Fight game must have features that make it unique such as powerups and a logins system, setting it apart from other already existing single-player 2D tank games.
+
+C3. Tank Fight game must have a login system as it is a project requirement to do so.
