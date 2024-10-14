@@ -12,3 +12,10 @@ _**"Usecase diagram"**_ is a visual representation of user-system interactions.
 
 
 ## Abstract and Highlevel Usecases
+
+<!DOCTYPE html>
+
+| UC1. Player makes a move (abstract usecase) |
+| ------------- |
+| TUCBW (base usecase): The player selects a cell on the grid and click or tap input. |
+| TUCEW (expanded usecase): The Player can see the game ends and player wins message or the game ends in a draw. |
