@@ -1,5 +1,3 @@
-# HW 1 ‐ Part A: Formulating Software Requirements 
-
 ## List of Formulated Functional Requirements:
 
 <!DOCTYPE html>
