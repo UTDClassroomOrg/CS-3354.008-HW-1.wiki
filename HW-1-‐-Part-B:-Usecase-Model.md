@@ -1,5 +1,3 @@
-# HW 1 ‐ Part B: Usecase Model
-
 **_"Usecase"_** is a business process that starts with an actor, ends with an actor, and the actor will accomplish some goals.
 
 _**"Usecase Model"**_ is essentially a collection or set of all these interactions between the system and the actors. It consists of:
